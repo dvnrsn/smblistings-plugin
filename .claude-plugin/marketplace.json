@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "smblistings",
+  "description": "SMB Listings: businesses for sale with asking price, revenue, cash flow and multiple, plus a deal-sourcing skill.",
+  "owner": {
+    "name": "SMB Listings"
+  },
+  "plugins": [
+    {
+      "name": "smblistings",
+      "description": "Search businesses for sale, check asking prices against comps, and keep a daily buy box. Bundles the SMB Listings MCP server and a deal-sourcing skill.",
+      "source": "./smblistings",
+      "category": "productivity",
+      "homepage": "https://smblistings.ai/docs"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "smblistings",
+  "version": "0.2.0",
+  "description": "Search businesses for sale, check asking prices against comps, test the loan payments, and keep a daily buy box. Bundles the SMB Listings MCP server and a deal-sourcing skill.",
+  "author": {
+    "name": "SMB Listings",
+    "url": "https://smblistings.ai"
+  },
+  "homepage": "https://smblistings.ai/docs",
+  "privacyPolicyUrl": "https://smblistings.ai/privacy",
+  "keywords": [
+    "acquisitions",
+    "search fund",
+    "eta",
+    "small business",
+    "deal sourcing",
+    "mcp"
+  ],
+  "license": "MIT"
+}
